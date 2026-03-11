@@ -2,7 +2,7 @@ def make_catsound():
     print("Mjau, mjau")
 
 def make_dogsound():
-    print("Mu mu mu")
+    print("Vov, vov")
 
 
 def main():
